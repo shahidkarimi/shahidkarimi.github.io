@@ -29,6 +29,7 @@ resources:
   - CNAME
   - vidsched/terms.html
   - vidsched/privacy.html
+  - vidsched/index.html
 
 
 
