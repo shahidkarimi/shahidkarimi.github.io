@@ -27,6 +27,8 @@ format:
   pdf: default
 resources:
   - CNAME
+  - vidsched/terms.html
+  - vidsched/privacy.html
 
 
 
